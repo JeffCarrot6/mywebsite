@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predpoveď Alergénov v Ovzduší</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌿 Predpoveď Alergénov</h1>
+            <p class="subtitle">Monitorovanie peľu a alergénov v ovzduší</p>
+        </header>
+
+        <div class="location-selector">
+            <label for="city">Vyberte mesto:</label>
+            <select id="city">
+                <option value="bratislava">Bratislava</option>
+                <option value="kosice">Košice</option>
+                <option value="zilina">Žilina</option>
+                <option value="presov">Prešov</option>
+                <option value="nitra">Nitra</option>
+            </select>
+            <button id="refreshBtn" class="btn-refresh">🔄 Obnoviť</button>
+        </div>
+
+        <div class="last-updated">
+            Posledná aktualizácia: <span id="lastUpdate">-</span>
+        </div>
+
+        <div class="forecast-grid" id="forecastGrid">
+            <!-- Forecast cards will be inserted here -->
+        </div>
+
+        <div class="details-section">
+            <h2>📊 Detailný prehľad</h2>
+            <div class="chart-container">
+                <canvas id="allergenChart"></canvas>
+            </div>
+        </div>
+
+        <div class="tips-section">
+            <h2>💡 Odporúčania pre alergikov</h2>
+            <div id="tipsContent">
+                <!-- Tips will be inserted here -->
+            </div>
+        </div>
+
+        <footer>
+            <p>Data sú orientačné. Pre presné informácie konzultujte s alergológom.</p>
+            <p>&copy; 2024 Predpoveď Alergénov</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
